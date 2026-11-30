@@ -1,5 +1,62 @@
 [
  {
+  "id": "eadc2ceb-5354-4e75-8944-11f3cd3720f4",
+  "slug": "kosoa-service-ad-movies",
+  "title": "サービス広告動画（ClipPick／ハナシル／カミキュラム）",
+  "year": 2026,
+  "category": "Advertising",
+  "tags": [
+   "Movie",
+   "AI"
+  ],
+  "client": "株式会社KOSOA",
+  "affiliation": "Freelance",
+  "role": "映像制作・AI 活用",
+  "url": "ClipPick https://clippick.jp/\r\nハナシル https://hanasu-shiru.jp/\r\nカミキュラム https://kamiculum.com/",
+  "summary": "ClipPick・ハナシル・カミキュラムの3サービスについて、SNS 広告向けの縦型（9:16）15 秒動画を制作。カミキュラムは訴求を変えた3パターンを作り分けた。AI を活用した動画づくりの仕組みを整え、構成から映像制作まで担当。",
+  "background": "3つのサービスは、どれも「使ってみると便利さが分かる」タイプで、画面の説明だけでは良さが伝わりにくい。SNS 広告で目に留まる短い動画で、困りごとへの共感から、使っている様子、始め方までを 15 秒で伝える必要があった。広告は訴求を変えて試すことが多いため、作り直しやパターン違いを素早く出せることも求められた。",
+  "approach": "各サービスの「誰の、どんな困りごとを解くか」を一言に絞り、冒頭の問いかけ → 実際の画面で見せる使い方 → サービス名と始め方、の流れで構成。ClipPick は 1 時間の録画から見どころが見つかりショートになるまで、ハナシルは 1on1 を録音するだけで面談の中身が整理される様子、カミキュラムは教育の流れが「登録・送る・完了」の3ステップで回る様子を、実際のアプリ画面を使って見せた。カミキュラムは、冒頭と最後の訴求だけを変えた3パターン（教える人が変わっても基準が変わらない／初月無料／導入サロンの紹介）を用意し、広告で比べられるようにした。動画づくりは、AI を活用して構成・画面の動き・文字の出し方を手順化し、Mac で書き出す流れに整えたことで、1本ずつ手で編集するよりも短い期間でパターン違いを作れるようにしている。",
+  "thumbnail": "/images/works/kosoa-service-ad-movies.webp",
+  "screenshot": null,
+  "published": true,
+  "featured": false,
+  "pinned": false,
+  "sort_order": 0,
+  "created_at": "2026-11-27T12:51:50.872667+00:00",
+  "updated_at": "2026-11-27T13:04:29.589717+00:00",
+  "secret": false,
+  "videos": "ClipPick /videos/works/kosoa-ad-clippick.mp4\nハナシル /videos/works/kosoa-ad-hanashiru.mp4\nカミキュラム（基本） /videos/works/kosoa-ad-kamiculum-base.mp4\nカミキュラム（初月無料） /videos/works/kosoa-ad-kamiculum-trial.mp4\nカミキュラム（導入サロン） /videos/works/kosoa-ad-kamiculum-salons.mp4"
+ },
+ {
+  "id": "29c4d05c-0992-432a-a717-9f7540af5bfd",
+  "slug": "nagomi-relaxation-website",
+  "title": "もみ処 Na.Go.Mi Website",
+  "year": 2026,
+  "category": "Web",
+  "tags": [
+   "Direction",
+   "Design",
+   "Development"
+  ],
+  "client": "もみ処 Na.Go.Mi",
+  "affiliation": "Freelance",
+  "role": "ディレクション・デザイン・構築・開発",
+  "url": "https://nagomitsuru.com/",
+  "summary": "山梨県都留市の温泉施設「より道の湯」館内にあるリラクゼーションサロン「もみ処 Na.Go.Mi」のWebサイトをリニューアル。サイト全体のディレクション、デザイン、Astroでの構築を担当。",
+  "background": "店舗の雰囲気がより伝わるよう、複数ページの構成でサイトを一新したいという依頼。照明を落とした施術室の落ち着いた空気と上質さを表現しつつ、メニューと料金、温泉施設の館内での行き方、予約への導線をわかりやすく整理することが求められた。",
+  "approach": "しっぽり明朝と暗めの色調、広い余白で、静けさのあるデザインにまとめた。都留の湧水をモチーフに、ローディングの水滴と波紋、写真に灯りがともるような現れ方、電球の明滅、カーソルに寄り添う灯りなどの動きを実装し、スマートフォンでも重くならないよう調整。メニュー、スタッフ、駅から館内までの道順を写真で追えるアクセス、ブログのページを用意し、電話とオンライン予約へ迷わずたどり着ける導線を設計した。日本語が単語の途中で折り返さないよう改行も整えている。Astroで構築し、Vercelで公開。",
+  "thumbnail": "/images/works/nagomi-relaxation-website.webp",
+  "screenshot": null,
+  "published": true,
+  "featured": false,
+  "pinned": false,
+  "sort_order": 0,
+  "created_at": "2026-11-24T05:47:41.498533+00:00",
+  "updated_at": "2026-11-24T05:47:41.498533+00:00",
+  "secret": false,
+  "videos": null
+ },
+ {
   "id": "80bca16a-8d70-47fa-996a-056692446e3b",
   "slug": "lab-morning-brief",
   "title": "今日のまとめ：予定・タスク・作業の進み・AIニュースを毎朝1ページに届ける仕組み",
@@ -26,7 +83,8 @@
   "sort_order": 0,
   "created_at": "2026-11-16T08:59:51.804438+00:00",
   "updated_at": "2026-11-16T08:59:51.804438+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "f100d112-e4ae-4087-bd37-b0e9f9fa4061",
@@ -55,7 +113,8 @@
   "sort_order": 0,
   "created_at": "2026-11-16T08:35:32.703011+00:00",
   "updated_at": "2026-11-16T08:54:03.373013+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "b1a979f0-a06d-4e77-b56a-2442279f3dcc",
@@ -81,7 +140,8 @@
   "sort_order": 0,
   "created_at": "2026-11-16T08:32:16.63946+00:00",
   "updated_at": "2026-11-16T08:54:19.894786+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "cdde8446-994c-4ffa-b228-e80e60659d0c",
@@ -109,7 +169,8 @@
   "sort_order": 0,
   "created_at": "2026-11-16T08:26:35.574908+00:00",
   "updated_at": "2026-11-16T08:27:58.39714+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "d8f498a7-07ef-40c3-bf96-227471e23ff8",
@@ -139,7 +200,8 @@
   "sort_order": 0,
   "created_at": "2026-11-13T08:06:38.183808+00:00",
   "updated_at": "2026-11-13T08:07:43.532344+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "3901706d-b8c5-4466-98cf-b29dd464f207",
@@ -170,7 +232,8 @@
   "sort_order": 0,
   "created_at": "2026-11-10T09:10:25.476169+00:00",
   "updated_at": "2026-11-10T10:33:19.760763+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "7710933a-b184-4dc3-8d98-84b605aba642",
@@ -196,7 +259,8 @@
   "sort_order": 0,
   "created_at": "2026-11-10T06:15:47.467313+00:00",
   "updated_at": "2026-11-10T06:17:01.624065+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "d1182141-290e-4be4-ab04-0453776fd740",
@@ -226,7 +290,8 @@
   "sort_order": 0,
   "created_at": "2026-11-10T01:30:48.13275+00:00",
   "updated_at": "2026-11-10T01:36:25.922137+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "5263fcba-bc31-47c2-b882-8396dc39dc08",
@@ -255,7 +320,8 @@
   "sort_order": 0,
   "created_at": "2026-11-09T09:01:31.184942+00:00",
   "updated_at": "2026-11-09T10:17:01.627126+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "3a4ac7b4-e410-4e8a-a64d-35485e66ec62",
@@ -284,7 +350,8 @@
   "sort_order": 0,
   "created_at": "2026-11-05T03:45:56.746736+00:00",
   "updated_at": "2026-11-05T03:51:28.54222+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "bde0c141-e84e-4f58-82d8-42e0591e2653",
@@ -312,7 +379,8 @@
   "sort_order": 0,
   "created_at": "2026-10-28T08:47:54.623155+00:00",
   "updated_at": "2026-10-28T08:50:29.721828+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "ae52a983-ed4c-410b-b4f5-2ff944d9270b",
@@ -340,7 +408,8 @@
   "sort_order": 0,
   "created_at": "2026-10-28T03:08:28.071546+00:00",
   "updated_at": "2026-10-28T03:35:38.976764+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "00245896-0de6-497d-a83d-bac669188afe",
@@ -370,7 +439,8 @@
   "sort_order": 0,
   "created_at": "2026-10-23T05:19:03.33664+00:00",
   "updated_at": "2026-10-23T05:24:03.365868+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "7d9dbd77-53ea-4f19-826b-f581207c2838",
@@ -398,7 +468,8 @@
   "sort_order": 0,
   "created_at": "2026-10-23T00:01:00+00:00",
   "updated_at": "2026-10-26T08:49:21.906369+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "e046fe04-4426-4967-b69d-3b543ac46222",
@@ -426,7 +497,8 @@
   "sort_order": 64,
   "created_at": "2026-10-23T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "14c7469f-59ba-4328-8e9e-f9825fe26012",
@@ -454,7 +526,8 @@
   "sort_order": 1,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "d112c88d-bf31-469d-88ee-90929b768dcc",
@@ -483,7 +556,8 @@
   "sort_order": 2,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-11-16T08:27:38.1855+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "85be5903-4a42-483a-8ada-3ee58e808fd6",
@@ -510,7 +584,8 @@
   "sort_order": 4,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "7139ffb5-c131-4faf-ac70-087fe066b73d",
@@ -534,11 +609,12 @@
   "screenshot": null,
   "published": true,
   "featured": false,
-  "pinned": false,
+  "pinned": true,
   "sort_order": 65,
   "created_at": "2026-10-22T00:00:00+00:00",
-  "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "updated_at": "2026-11-28T02:04:31.111566+00:00",
+  "secret": false,
+  "videos": null
  },
  {
   "id": "a176cd2b-b23a-446a-9759-a47812621949",
@@ -566,7 +642,8 @@
   "sort_order": 5,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "b613a6ed-9bdb-4def-b61b-e878dc7a374d",
@@ -594,7 +671,8 @@
   "sort_order": 6,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "098e63da-2958-4c5f-af8d-ee5b84244c61",
@@ -621,7 +699,8 @@
   "sort_order": 7,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "0c316f2c-b2ad-4231-bdaf-bcc59e90b618",
@@ -648,7 +727,8 @@
   "sort_order": 8,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "1f5f2359-7132-4996-96fe-29f2b6d3fb3c",
@@ -676,7 +756,8 @@
   "sort_order": 9,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "fff7f548-b452-4270-ad3a-cd43d9baade4",
@@ -704,7 +785,8 @@
   "sort_order": 10,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "31ba272f-5309-4460-8e9e-1d5c22e1e5fc",
@@ -732,7 +814,8 @@
   "sort_order": 11,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "0152e542-bf8c-40ac-b507-bb6aa8933161",
@@ -760,7 +843,8 @@
   "sort_order": 13,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "312cdd96-1eca-465e-b7c3-f93a01412cbb",
@@ -788,7 +872,8 @@
   "sort_order": 14,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "8df0de58-e055-43b4-be83-24e4f9d32cb0",
@@ -816,7 +901,8 @@
   "sort_order": 15,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "fa193b06-1b9b-4121-82c5-f856f0947433",
@@ -842,7 +928,8 @@
   "sort_order": 16,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "47741a74-4603-4c9d-944c-8f4f2b618371",
@@ -870,7 +957,8 @@
   "sort_order": 20,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "73bae345-e561-46e3-adbf-373cb016dd5b",
@@ -896,7 +984,8 @@
   "sort_order": 23,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "2bac96e4-fa13-4efc-9ccb-348d0966ce82",
@@ -923,7 +1012,8 @@
   "sort_order": 30,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "86222ea1-9255-41f3-905f-0b6fe73fb64c",
@@ -950,7 +1040,8 @@
   "sort_order": 35,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "8eb80c98-c37c-4ed1-bcba-a2ca040c6c71",
@@ -978,7 +1069,8 @@
   "sort_order": 36,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "bd3e7f86-0ba4-42ea-be1a-389c5730041f",
@@ -1006,7 +1098,8 @@
   "sort_order": 38,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "3f9a1bc7-f580-4dd5-b6f5-b5ac6080356e",
@@ -1033,7 +1126,8 @@
   "sort_order": 43,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "89f38da7-b2b6-4568-bcce-c37ca7bc01c3",
@@ -1059,7 +1153,8 @@
   "sort_order": 47,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "9f73fe07-5d43-437a-b31d-458cfb862b1b",
@@ -1085,7 +1180,8 @@
   "sort_order": 51,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "c9844b01-d673-4f8a-9033-e36e2f295e2c",
@@ -1112,7 +1208,8 @@
   "sort_order": 52,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "c5c53365-8aa2-40e1-a1fe-33e956778410",
@@ -1138,7 +1235,8 @@
   "sort_order": 53,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "0ae70901-bb26-4206-9989-c5f73ac8ba89",
@@ -1165,7 +1263,8 @@
   "sort_order": 54,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T03:20:27.086615+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  },
  {
   "id": "c6017057-65a6-4ad3-8d8f-e700e2fddd4e",
@@ -1191,6 +1290,7 @@
   "sort_order": 62,
   "created_at": "2026-10-22T00:00:00+00:00",
   "updated_at": "2026-10-23T04:46:33.075335+00:00",
-  "secret": false
+  "secret": false,
+  "videos": null
  }
 ]
